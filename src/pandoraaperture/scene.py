@@ -15,9 +15,11 @@ from gaiaoffline import Gaia
 from sparse3d import Sparse3D, stack
 
 from . import NIRDAReference, VISDAReference, config
+from .dispersedprf import DispersedPRF
 from .docstrings import add_docstring
 from .fits import FITSMixins
-from .prf import PRF, DispersedPRF, SpatialPRF
+from .prf import PRF
+from .spatialprf import SpatialPRF
 
 
 @add_docstring(parameters=["prf", "wcs", "time", "user_cat"])

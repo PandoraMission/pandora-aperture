@@ -3541,14 +3541,14 @@ files = [
 
 [[package]]
 name = "pandoraref"
-version = "2.9.1"
+version = "3.0.2"
 description = ""
 optional = false
-python-versions = "<3.13,>=3.9"
+python-versions = "<3.15,>=3.9"
 groups = ["main"]
 files = [
-    {file = "pandoraref-2.9.1-py3-none-any.whl", hash = "sha256:a1bcd19f200e2ac5f3d34ee18f09e97ac3653fc4d96ac6484705a59707c43a4a"},
-    {file = "pandoraref-2.9.1.tar.gz", hash = "sha256:d4129922f4bd7a2075559a5c40b2c476bf13870c6a60e8d9ec4c0f156f0a1a6d"},
+    {file = "pandoraref-3.0.2-py3-none-any.whl", hash = "sha256:1d26021da7531081765d80cc067172a75ac40ec3142a0a3db6e02f243dfe4a25"},
+    {file = "pandoraref-3.0.2.tar.gz", hash = "sha256:81e38cc5abee4639aa50ac91aa344d37e639972964bd6982efc2e4280ec38e8a"},
 ]
 
 [package.dependencies]
@@ -5481,4 +5481,4 @@ type = ["pytest-mypy"]
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.9,<3.13"
-content-hash = "2737bc8b43e0889544f6467ea50f514088535ce0f77db3f76b4ecc25bb1094b0"
+content-hash = "d1b05134c55674e6ef068ab6c91a27f405c79ee48efb4799d864229b4069d023"

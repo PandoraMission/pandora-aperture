@@ -172,6 +172,11 @@ DOCSTRINGS = {
         float,
         "Value showing how much flux is inside the aperture.",
     ),
+    "temperature": (
+        u.Quantity,
+        "Any temperature that the PRF may be a function of. In practice, this is often the delta"
+        "temperature between the primary and secondary mirrors.",
+    ),
 }
 
 

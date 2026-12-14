@@ -1,4 +1,5 @@
 # Standard library
+# isort: off
 import logging  # noqa: E402
 import os  # noqa
 from glob import glob
@@ -144,5 +145,8 @@ def display_config() -> pd.DataFrame:
 NIRDAReference = pr.NIRDAReference()
 VISDAReference = pr.VISDAReference()
 
-from .prf import PRF, DispersedPRF, SpatialPRF  # noqa: E402,F401
+from .prf import PRF  # noqa: E402,F401
+from .spatialprf import SpatialPRF  # noqa: E402,F401
+from .dispersedprf import DispersedPRF  # noqa: E402,F401
+from .thermalprf import ThermalPRF  # noqa: E402,F401
 from .scene import DispersedSkyScene, ROISkyScene, SkyScene  # noqa: E402,F401
