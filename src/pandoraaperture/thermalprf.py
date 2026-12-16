@@ -7,7 +7,7 @@ import numpy as np
 from astropy.io import fits
 from scipy.interpolate import RectBivariateSpline
 
-from . import VISDAReference
+from . import NIRDAReference, VISDAReference
 from .docstrings import add_docstring
 from .prf import PRF
 from .utils import interpfunc
@@ -148,10 +148,8 @@ class ThermalPRF(PRF):
         """
         if name.lower() in ["v", "vis", "vda", "visda"]:
             file = VISDAReference.prf_temperature_file
-        elif name.lower() in ["n", "nir", "nirda", "ir"]:
-            raise ValueError(
-                f"Can not open NIRDA PRF with class `{cls.__name__}`. Try a `DispersedPRF`."
-            )
+        elif name.lower() in ["n", "nir", "nirda"]:
+            file = NIRDAReference.prf_temperature_file
         else:
             raise ValueError(
                 f"Can not parse PRF name '{name}', please select a different name."
@@ -163,7 +161,10 @@ class ThermalPRF(PRF):
         fig, ax = plt.subplots(
             1,
             self.flux.shape[2],
-            figsize=(20, 1),
+            figsize=(
+                self.temperature.shape[0],
+                int(np.ceil(((self.flux.shape[0] / self.flux.shape[1]) / 2))),
+            ),
             dpi=150,
             # sharex=True,
             # sharey=True,
